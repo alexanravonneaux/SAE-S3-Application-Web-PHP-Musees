@@ -1,0 +1,169 @@
+/* ====== Style général MuséaFrance ====== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(180deg, #0b1e3a, #132f5c);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ====== Header ====== */
+header {
+    margin-top: 80px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8em;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.gold {
+    color: #f1c40f;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    color: #dcdcdc;
+}
+
+/* ====== Boutons ====== */
+.buttons {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    font-size: 1.2em;
+    padding: 15px 40px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    width: 250px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.btn.guest {
+    background-color: #1a2f50;
+    color: white;
+    border: 2px solid #f1c40f;
+}
+
+.btn.user {
+    background-color: #f1c40f;
+    color: #0b1e3a;
+}
+
+.btn.admin {
+    background-color: transparent;
+    border: 2px solid #f1c40f;
+    color: #f1c40f;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* ====== Lien inscription / Connexion ====== */
+.register {
+    margin-top: 30px;
+    font-size: 1em;
+    color: #ccc;
+}
+
+.register a {
+    color: #f1c40f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
+
+/* ====== Formulaire d'inscription ====== */
+.form-container {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid #f1c40f;
+    border-radius: 20px;
+    width: 350px;
+    margin: 50px auto;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 0 20px rgba(241, 196, 15, 0.1);
+}
+
+.form-container label {
+    text-align: left;
+    font-weight: bold;
+    color: #f1c40f;
+}
+
+.form-container input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: #1a2f50;
+    color: white;
+    font-size: 1em;
+}
+
+.form-container input::placeholder {
+    color: #bbb;
+}
+
+.form-container button {
+    margin-top: 10px;
+    background-color: #f1c40f;
+    color: #0b1e3a;
+    border: none;
+    border-radius: 30px;
+    padding: 12px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-container button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* ====== Messages ====== */
+.message {
+    margin-top: 15px;
+    font-size: 1em;
+}
+
+.success {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.error {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* ====== Footer ====== */
+footer {
+    margin-top: auto;
+    padding: 20px;
+    font-size: 0.9em;
+    color: #aaa;
+    background-color: rgba(0,0,0,0.2);
+}
